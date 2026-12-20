@@ -248,7 +248,7 @@ civiceducator/
 
 ### Prerequisites
 
-- Node.js `>=14`
+- Node.js `>=20.17`
 - npm `>=6`
 
 ### Installation
